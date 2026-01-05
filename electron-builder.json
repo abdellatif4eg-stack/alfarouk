@@ -1,0 +1,14 @@
+{
+  "appId": "printing-center-accounting",
+  "productName": "Printing Center Accounting",
+  "files": [
+    "dist/**/*",
+    "electron.js"
+  ],
+  "directories": {
+    "buildResources": "assets"
+  },
+  "win": {
+    "target": "nsis"
+  }
+}
